@@ -1,0 +1,12 @@
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+.tdlib-build/
+.DS_Store
+Thumbs.db
+# Generated from the matching official TDLib checkout during the build.
+app/src/main/java/org/drinkless/tdlib/
+app/src/main/jniLibs/
+app/tdlib-runtime/
